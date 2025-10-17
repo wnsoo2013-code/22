@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>부경대학교 화학공학과</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module">
+    import React from "https://cdn.skypack.dev/react";
+    import ReactDOM from "https://cdn.skypack.dev/react-dom";
+    const App = () => (
+      React.createElement('div', {className: 'min-h-screen bg-gray-50 text-gray-800 flex flex-col items-center justify-center'}, [
+        React.createElement('img', {src: 'https://upload.wikimedia.org/wikipedia/commons/0/05/PKNU_emblem.png', className: 'w-24 h-24 mb-6'}),
+        React.createElement('h1', {className: 'text-3xl font-bold'}, '부경대학교 화학공학과'),
+        React.createElement('p', {className: 'text-gray-600 mt-2 text-center max-w-md'}, '미래를 설계하는 화학공학 — 에너지·환경·소재 융합연구로 지속가능한 사회를 만듭니다.'),
+        React.createElement('a', {href: '#', className: 'mt-6 px-5 py-3 bg-blue-600 text-white rounded-md'}, '학과 소개 보기')
+      ])
+    );
+    ReactDOM.render(React.createElement(App), document.getElementById('root'));
+  </script>
+</body>
+</html>
